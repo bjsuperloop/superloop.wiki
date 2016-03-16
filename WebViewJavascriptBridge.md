@@ -1,18 +1,18 @@
-Welcome to the superloop wiki!
-
-### Native
-
 <html>
+
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 </head>
+
 <body>
-    <table>
+    <h3>WebViewJavascriptBridge Wiki文档</h3>
+    <h3>Native</h3>
+    <table border="1">
         <tbody>
             <tr>
                 <td><em>方法</em></td>
                 <td><em>参数</em></td>
-                <td><em>返回结果</em></td>
+                <td><em>回调</em></td>
                 <td><em>版本</em></td>
             </tr>
             <tr>
@@ -35,7 +35,28 @@ Welcome to the superloop wiki!
             </tr>
         </tbody>
     </table>
+    <br>
+    <h3>JS</h3>
+    <table border="1">
+        <tbody>
+            <tr>
+                <td><em>方法</em></td>
+                <td><em>参数</em></td>
+                <td><em>响应结果</em></td>
+                <td><em>版本</em></td>
+            </tr>
+            <tr>
+                <td>showSearch</td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;data:'{ name:'test' }'
+                    <br>}
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+        </tbody>
+    </table>
 </body>
-</html>
 
-JS
+</html>
