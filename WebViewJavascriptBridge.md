@@ -37,7 +37,7 @@
     </table>
     <br>
     <h3>JS</h3>
-    <table border="1">
+    <table>
         <tbody>
             <tr>
                 <td><em>方法</em></td>
@@ -46,7 +46,7 @@
                 <td><em>版本</em></td>
             </tr>
             <tr>
-                <td>showSearch</td>
+                <td>searchRenderResult</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;data:'{ name:'test' }'
                     <br>}
