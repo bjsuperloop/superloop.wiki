@@ -33,6 +33,16 @@
                 </td>
                 <td>1.0</td>
             </tr>
+            <tr>
+                <td>alert</td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;content:'关注成功'
+                    <br>}
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
         </tbody>
     </table>
     <br>
