@@ -7,7 +7,7 @@
 <body>
     <h3>WebViewJavascriptBridge Wiki文档</h3>
     <h3>Native</h3>
-    <table border="1">
+    <table>
         <tbody>
             <tr>
                 <td><em>方法</em></td>
