@@ -16,6 +16,16 @@
                 <td><em>版本</em></td>
             </tr>
             <tr>
+                <td>navigate</td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'file:///index.html'
+                    <br>}
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
                 <td>httpRequest</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;type:'GET',
