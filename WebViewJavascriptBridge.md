@@ -11,12 +11,14 @@
         <tbody>
             <tr>
                 <td><em>方法</em></td>
+                <td><em>描述</em></td>
                 <td><em>参数</em></td>
                 <td><em>回调</em></td>
                 <td><em>版本</em></td>
             </tr>
             <tr>
                 <td>navigate</td>
+                <td>跳转到页面并打开url</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'file:///index.html'
                     <br>}
@@ -27,6 +29,7 @@
             </tr>
             <tr>
                 <td>httpRequest</td>
+                <td>httpRequest请求</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;type:'GET',
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'http://api.superloop.com.cn/locations',
@@ -45,6 +48,7 @@
             </tr>
             <tr>
                 <td>alert</td>
+                <td>普通弹出框</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;content:'关注成功'
                     <br>}
@@ -61,12 +65,14 @@
         <tbody>
             <tr>
                 <td><em>方法</em></td>
+                <td><em>描述</em></td>
                 <td><em>参数</em></td>
                 <td><em>响应结果</em></td>
                 <td><em>版本</em></td>
             </tr>
             <tr>
                 <td>searchRenderResult</td>
+                <td>渲染搜索结果页面</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;data:'{ name:'test' }'
                     <br>}
