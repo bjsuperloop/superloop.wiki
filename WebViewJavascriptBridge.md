@@ -20,7 +20,7 @@
                 <td>navigate</td>
                 <td>跳转到页面并打开url</td>
                 <td>{
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'file:///index.html', // url地址
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'index.html', // url地址
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;target:'_blank',  // 跳转方式：_blank在新页面打开，空在当前页打开
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;pageName:'topics'
                     <br>}
