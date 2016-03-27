@@ -31,7 +31,7 @@
             </tr>
             <tr>
                 <td>httpRequest</td>
-                <td>httpRequest请求</td>
+                <td>httpRequest请求<br>状态码：<br>106-当前网络不可用，请检测网络连接！<br>107-网络连接超时，请稍候重试！<br>200-请求成功</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;type:'GET',
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'http://api.superloop.com.cn/locations',
@@ -42,7 +42,7 @@
                 </td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;responseText:'{code:0,message:"success"}',
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;code:12004,
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;code:678,
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;message:'当前网络不可用，请检测网络连接！',
                     <br> }
                 </td>
