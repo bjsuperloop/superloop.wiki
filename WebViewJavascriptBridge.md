@@ -122,7 +122,7 @@
         </tbody>
     </table>
     <br>
-    <h3>navigate页面描述</h3>
+    <h3 id="navigate">navigate页面描述</h3>
     <table>
         <tbody>
             <tr>
@@ -135,16 +135,9 @@
                 <td>个人资料详情页</td>
                 <td></td>
             </tr>
-        </tbody>
-        <tbody>
             <tr>
-                <td><em>方法</em></td>
-                <td><em>描述</em></td>
-                <td><em>参数</em></td>
-            </tr>
-            <tr>
-                <td>MineDetail</td>
-                <td>个人资料详情页</td>
+                <td>MineBasicInfo</td>
+                <td>个人基本信息页</td>
                 <td></td>
             </tr>
         </tbody>
