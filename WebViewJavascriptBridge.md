@@ -68,33 +68,6 @@
                 </td>
                 <td>1.0</td>
             </tr>
-            <tr>
-                <td>mineDetail</td>
-                <td>打开个人详情页</td>
-                <td>
-                </td>
-                <td>
-                </td>
-                <td>1.0</td>
-            </tr>
-            <tr>
-                <td>focusTopic</td>
-                <td>打开关注的话题</td>
-                <td>
-                </td>
-                <td>
-                </td>
-                <td>1.0</td>
-            </tr>
-            <tr>
-                <td>mineBasicInfo</td>
-                <td>打开个人基本信息页</td>
-                <td>
-                </td>
-                <td>
-                </td>
-                <td>1.0</td>
-            </tr>
         </tbody>
     </table>
     <br>
@@ -131,8 +104,53 @@
                 <td><em>参数</em></td>
             </tr>
             <tr>
+                <td>FocusTopic</td>
+                <td>关注的话题</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MyFavorite</td>
+                <td>我的收藏</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MyComment</td>
+                <td>我的评论</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MyTopic</td>
+                <td>我的话题</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>CallCharges</td>
+                <td>通话资费</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Wallet</td>
+                <td>我的钱包</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Authentication</td>
+                <td>审核认证</td>
+                <td></td>
+            </tr>
+            <tr>
                 <td>MineDetail</td>
                 <td>个人资料详情页</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MineDetailEvaluate</td>
+                <td>个人资料页-评价</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MineDetailTopic</td>
+                <td>个人资料页-话题</td>
                 <td></td>
             </tr>
             <tr>
