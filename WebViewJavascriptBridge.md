@@ -99,7 +99,7 @@
     <table>
         <tbody>
             <tr>
-                <td><em>方法</em></td>
+                <td><em>PageName</em></td>
                 <td><em>描述</em></td>
                 <td><em>参数</em></td>
             </tr>
