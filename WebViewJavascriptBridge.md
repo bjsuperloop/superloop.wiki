@@ -21,8 +21,8 @@
                 <td>跳转到页面并打开url</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'index.html', // url地址
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;target:'_blank',  // 跳转方式：_blank在新页面打开，空在当前页打开
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;page:'topics'
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;target:'_blank', // 跳转方式：_blank在新页面打开，空在当前页打开
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;page:<a href="#navigate">描述</a>
                     <br>}
                 </td>
                 <td>
@@ -59,6 +59,42 @@
                 </td>
                 <td>1.0</td>
             </tr>
+            <tr>
+                <td>finish</td>
+                <td>关闭当前页</td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>mineDetail</td>
+                <td>打开个人详情页</td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>focusTopic</td>
+                <td>打开关注的话题</td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>mineBasicInfo</td>
+                <td>打开个人基本信息页</td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
         </tbody>
     </table>
     <br>
@@ -82,6 +118,34 @@
                 <td>
                 </td>
                 <td>1.0</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <h3>navigate页面描述</h3>
+    <table>
+        <tbody>
+            <tr>
+                <td><em>方法</em></td>
+                <td><em>描述</em></td>
+                <td><em>参数</em></td>
+            </tr>
+            <tr>
+                <td>MineDetail</td>
+                <td>个人资料详情页</td>
+                <td></td>
+            </tr>
+        </tbody>
+        <tbody>
+            <tr>
+                <td><em>方法</em></td>
+                <td><em>描述</em></td>
+                <td><em>参数</em></td>
+            </tr>
+            <tr>
+                <td>MineDetail</td>
+                <td>个人资料详情页</td>
+                <td></td>
             </tr>
         </tbody>
     </table>
