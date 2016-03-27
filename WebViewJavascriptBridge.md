@@ -22,7 +22,7 @@
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'index.html', // url地址
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;target:'_blank', // 跳转方式：_blank在新页面打开，空在当前页打开
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;page:<a href="#navigate">描述</a>
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;page:&nbsp;&nbsp;<a href="#user-content-navigate页面描述">描述</a>
                     <br>}
                 </td>
                 <td>
