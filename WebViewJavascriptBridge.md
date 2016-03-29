@@ -60,7 +60,7 @@
                 <td>1.0</td>
             </tr>
             <tr>
-                <td>finish</td>
+                <td>close</td>
                 <td>关闭当前页</td>
                 <td>
                 </td>
