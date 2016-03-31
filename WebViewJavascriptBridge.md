@@ -109,17 +109,17 @@
                 <td></td>
             </tr>
             <tr>
-                <td>MyFavorite</td>
+                <td>MineFavorite</td>
                 <td>我的收藏</td>
                 <td></td>
             </tr>
             <tr>
-                <td>MyComment</td>
+                <td>MineComment</td>
                 <td>我的评论</td>
                 <td></td>
             </tr>
             <tr>
-                <td>MyTopic</td>
+                <td>MineTopic</td>
                 <td>我的话题</td>
                 <td></td>
             </tr>
