@@ -31,7 +31,12 @@
             </tr>
             <tr>
                 <td>httpRequest</td>
-                <td>httpRequest请求<br>状态码：<br>106-没有网络，请检测网络连接！<br>107-网络连接超时，请稍候重试！<br>404-未知错误<br>601-请求成功</td>
+                <td>httpRequest请求
+                    <br>状态码：
+                    <br>106-没有网络，请检测网络连接！
+                    <br>107-网络连接超时，请稍候重试！
+                    <br>404-未知错误
+                    <br>601-请求成功</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;type:'GET',
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'http://api.superloop.com.cn/locations',
@@ -45,6 +50,30 @@
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;code:106,
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;message:'没有网络，请检测网络连接！',
                     <br> }
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>changeCover</td>
+                <td>修改封面</td>
+                <td>
+                </td>
+                <td>
+                    {
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'http://img.superloop.com.cn/11/superloop_fasdfasdfajsdfjasdf.png',
+                     }
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>changeAvatar</td>
+                <td>修改头像</td>
+                <td>
+                </td>
+                <td>
+                    {
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;url:'http://img.superloop.com.cn/11/superloop_fasdfasdfajsdfjasdf.png',
+                     }
                 </td>
                 <td>1.0</td>
             </tr>
