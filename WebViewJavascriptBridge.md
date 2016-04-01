@@ -114,30 +114,6 @@
         </tbody>
     </table>
     <br>
-    <h3>JS</h3>
-    <table>
-        <tbody>
-            <tr>
-                <td><em>方法</em></td>
-                <td><em>描述</em></td>
-                <td><em>参数</em></td>
-                <td><em>响应结果</em></td>
-                <td><em>版本</em></td>
-            </tr>
-            <tr>
-                <td>searchRenderResult</td>
-                <td>渲染搜索结果页面</td>
-                <td>{
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;data:'{ name:'test' }'
-                    <br>}
-                </td>
-                <td>
-                </td>
-                <td>1.0</td>
-            </tr>
-        </tbody>
-    </table>
-    <br>
     <h3 id="navigate">navigate页面描述</h3>
     <table>
         <tbody>
@@ -200,6 +176,30 @@
                 <td>MineBasicInfo</td>
                 <td>个人基本信息页</td>
                 <td></td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <h3>JS</h3>
+    <table>
+        <tbody>
+            <tr>
+                <td><em>方法</em></td>
+                <td><em>描述</em></td>
+                <td><em>参数</em></td>
+                <td><em>响应结果</em></td>
+                <td><em>版本</em></td>
+            </tr>
+            <tr>
+                <td>searchRenderResult</td>
+                <td>渲染搜索结果页面</td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;data:'{ name:'test' }'
+                    <br>}
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
             </tr>
         </tbody>
     </table>
