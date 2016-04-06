@@ -191,10 +191,10 @@
                 <td><em>版本</em></td>
             </tr>
             <tr>
-                <td>searchRenderResult</td>
-                <td>渲染搜索结果页面</td>
+                <td>otherDetailUserInfo</td>
+                <td>他人页用户信息</td>
                 <td>{
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;data:'{ name:'test' }'
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:'125'
                     <br>}
                 </td>
                 <td>
