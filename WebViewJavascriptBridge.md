@@ -201,6 +201,15 @@
                 </td>
                 <td>1.0</td>
             </tr>
+            <tr>
+                <td>confirmEvent</td>
+                <td>确认按钮事件</td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
         </tbody>
     </table>
 </body>
