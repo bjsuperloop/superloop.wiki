@@ -93,9 +93,22 @@
             </tr>
             <tr>
                 <td>alert</td>
-                <td>普通弹出框</td>
+                <td>普通弹出框<br>默认显示3秒关闭</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;content:'关注成功'
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;delay:5 //提示框显示时长
+                    <br>}
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>loading</td>
+                <td>等待提示框<br>content:空只显示loading框<br>type:show-显示,close-关闭</td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;content:'关注成功' // 提示文本
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;type:'show' // 显示或关闭
                     <br>}
                 </td>
                 <td>
