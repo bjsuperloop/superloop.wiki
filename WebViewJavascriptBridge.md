@@ -105,10 +105,10 @@
             </tr>
             <tr>
                 <td>loading</td>
-                <td>等待提示框<br>content:空只显示loading框<br>type:show-显示,close-关闭</td>
+                <td>等待提示框<br>content:空只显示loading框<br>show:1-显示,0-关闭</td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;content:'关注成功' // 提示文本
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;type:'show' // 显示或关闭
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;show:'show' // 显示或关闭
                     <br>}
                 </td>
                 <td>
