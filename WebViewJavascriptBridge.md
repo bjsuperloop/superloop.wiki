@@ -139,7 +139,7 @@
             </tr>
             <tr>
                 <td>close</td>
-                <td>关闭当前页<br>参数说明：<br>reload:0或空不操作，1-调用js方法<a href="#user-content-reload">reload</a></td>
+                <td>关闭当前页<br>参数说明：<br>reload:0或空不操作，1-调用js方法<a href="#user-content-jsmethodJS">reload</a></td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;reload:1
                     <br>}
@@ -217,7 +217,7 @@
         </tbody>
     </table>
     <br>
-    <h3>JS</h3>
+    <h3 id="jsmethod">JS</h3>
     <table>
         <tbody>
             <tr>
@@ -248,7 +248,7 @@
                 <td>1.0</td>
             </tr>
             <tr>
-                <td><div id="reload">reload</div></td>
+                <td>reload</td>
                 <td>重新加载接口</td>
                 <td>
                 </td>
