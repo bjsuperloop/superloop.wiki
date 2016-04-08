@@ -248,7 +248,7 @@
                 <td>1.0</td>
             </tr>
             <tr>
-                <td><h3 id="reload"></h3>reload</td>
+                <td>reload</td>
                 <td>重新加载接口</td>
                 <td>
                 </td>
