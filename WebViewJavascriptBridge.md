@@ -92,6 +92,28 @@
                 <td>1.0</td>
             </tr>
             <tr>
+                <td>IM</td>
+                <td>即时通讯</td>
+                </td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:126
+                    <br> }
+                </td>
+                <td></td>
+                <td>1.0</td>
+            </tr>
+            <tr>
+                <td>call</td>
+                <td>拨打电话</td>
+                </td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:126
+                    <br> }
+                </td>
+                <td></td>
+                <td>1.0</td>
+            </tr>
+            <tr>
                 <td>alert</td>
                 <td>普通弹出框<br>默认显示3秒关闭</td>
                 <td>{
