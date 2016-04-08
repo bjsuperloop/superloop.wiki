@@ -247,8 +247,8 @@
                 </td>
                 <td>1.0</td>
             </tr>
-            <tr id="reload">
-                <td>reload</td>
+            <tr>
+                <td><span id="reload">reload</span></td>
                 <td>重新加载接口</td>
                 <td>
                 </td>
