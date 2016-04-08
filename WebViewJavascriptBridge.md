@@ -139,8 +139,10 @@
             </tr>
             <tr>
                 <td>close</td>
-                <td>关闭当前页</td>
-                <td>
+                <td>关闭当前页<br>参数说明：<br>reload:0或空不操作，1-重新加载接口</td>
+                <td>{
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;reload:1
+                    <br>}
                 </td>
                 <td>
                 </td>
