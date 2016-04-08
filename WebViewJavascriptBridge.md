@@ -96,11 +96,7 @@
                 <td>即时通讯</td>
                 </td>
                 <td>{
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:126,
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;nickname:'最少4个字',
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;avatar:'http://img.superloop.com.cn/126/superloop_askdjfaksjdfljsadfjasdfj.png',
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;cover:'http://img.superloop.com.cn/126/superloop_askdjfaksjdfljsadfjasdfj.png',
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;price:'20'
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:126
                     <br> }
                 </td>
                 <td></td>
@@ -111,7 +107,11 @@
                 <td>拨打电话</td>
                 </td>
                 <td>{
-                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:126
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;id:126,
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;nickname:'最少4个字',
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;avatar:'http://img.superloop.com.cn/126/superloop_askdjfaksjdfljsadfjasdfj.png',
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;cover:'http://img.superloop.com.cn/126/superloop_askdjfaksjdfljsadfjasdfj.png',
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;price:'20'
                     <br> }
                 </td>
                 <td></td>
