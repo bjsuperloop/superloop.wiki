@@ -139,7 +139,7 @@
             </tr>
             <tr>
                 <td>close</td>
-                <td>关闭当前页<br>参数说明：<br>reload:0或空不操作，1-重新加载接口</td>
+                <td>关闭当前页<br>参数说明：<br>reload:0或空不操作，1-调用js方法<a href="#user-content-reload">reload</a></td>
                 <td>{
                     <br>&nbsp;&nbsp;&nbsp;&nbsp;reload:1
                     <br>}
@@ -241,6 +241,15 @@
             <tr>
                 <td>confirmEvent</td>
                 <td>确认按钮事件</td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>1.0</td>
+            </tr>
+            <tr id="reload">
+                <td>reload</td>
+                <td>重新加载接口</td>
                 <td>
                 </td>
                 <td>
